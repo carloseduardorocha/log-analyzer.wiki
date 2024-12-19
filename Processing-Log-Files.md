@@ -6,6 +6,13 @@ The Log Analyzer application allows you to process log files by extracting relev
 
 ---
 
+## **First of All:**
+
+### 📄 Postman Documentation
+
+To streamline API testing, you can use the Postman collection specifically created for this project. It contains all the necessary endpoints, making it easier to test and validate functionality. [Click Here](https://documenter.getpostman.com/view/15465603/2sAYJ1mNeY) to access the Postman documentation.
+
+---
 ### 📁 Step 1: Add Log Files
 1. Place your log files in the following directory of the project:
 ```bash
