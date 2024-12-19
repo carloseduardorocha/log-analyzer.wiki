@@ -111,11 +111,3 @@ To run PHPStan and perform a static code analysis, use the following command:
 ```bash
 ./vendor/bin/phpstan analyse -c phpstan.neon --memory-limit 512M
 ```
-
-### 3 - Running Project Tests
-
-To run the project's tests, use the following command:
-
-```bash
-./vendor/bin/sail artisan test
-```
