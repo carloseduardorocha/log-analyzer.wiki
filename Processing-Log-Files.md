@@ -62,3 +62,9 @@ http://log-analyzer.local:91/horizon
 * Processed log files are automatically deleted to free up storage space.
 * Ensure Horizon is running and accessible to track job statuses effectively.
 * A Postman collection and documentation for the API routes will be made available soon for easier interaction with the endpoints.
+
+***
+
+## Got any questions? Watch the tutorial video!
+
+* If you have any doubts about processing log files and extracting important information, check out our tutorial video for a step-by-step guide. [Watch the tutorial here](https://www.loom.com/share/c8a855278ba54fe98aff3d2665430905?sid=52be6883-ba31-4318-a191-321b5a13f13c).
