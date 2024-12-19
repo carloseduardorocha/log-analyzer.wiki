@@ -2,7 +2,7 @@ To install the project on your development machine, follow these steps:
 
 ## 📌 Pre-requisites
 
-Make sure you have [Docker](https://docs.docker.com/get-docker/) and [Docker Compose](https://docs.docker.com/compose/install/#install-compose) installed on your machine.
+Make sure you have <a href="https://docs.docker.com/get-docker/" target="_blank">Docker</a> and <a href="https://docs.docker.com/compose/install/#install-compose" target="_blank">Docker Compose</a> installed on your machine.
 
 ## 📌 Project Setup and Dependencies
 
@@ -86,7 +86,7 @@ Then add this line at the end of the file:
 
 Your application should now be running under the following domain:
 
-[http://log-analyzer.local:91](http://log-analyzer.local:91)
+<a href="http://log-analyzer.local:91" target="_blank">http://log-analyzer.local:91</a>
 
 
 ***
