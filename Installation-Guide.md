@@ -17,7 +17,7 @@ git clone git@github.com:carloseduardorocha/log-analyzer.git
 
 ### 2 - Set up the environment
 
-Navigate to the project directory:
+Navigate to the project directory by running the following command:
 
 ```bash
 cd log-analyzer/
@@ -29,7 +29,12 @@ Duplicate the `.env.example` file and rename the copy to `.env`:
 cp .env.example .env
 ```
 
-### 3 - Start the Docker development container
+### 3 - Install the composer:
+```ssh
+sudo composer install
+```
+
+### 4 - Start the Docker development container
 
 Start the container by running the following command:
 
@@ -37,37 +42,37 @@ Start the container by running the following command:
 ./vendor/bin/sail up -d
 ```
 
-### 4 - Run Composer, run migrations, create symbolic link, and generate the application key
+### 5 - Run Composer, run migrations, create symbolic link, and generate the application key
 
 Inside the project folder, run the following steps:
 
-#### 4.1 - Install dependencies with Composer
+#### 5.1 - Install dependencies with Composer
 
 ```bash
 ./vendor/bin/sail composer install
 ```
 
-#### 4.2 - Create the symbolic link for storage
+#### 5.2 - Create the symbolic link for storage
 
 ```bash
 ./vendor/bin/sail artisan storage:link
 ```
 
-#### 4.3 - Run migrations and seed the database
+#### 5.3 - Run migrations and seed the database
 
 ```bash
 ./vendor/bin/sail artisan migrate:fresh --seed
 ```
 
-#### 4.4 - Generate the application key
+#### 5.4 - Generate the application key
 
 ```bash
 ./vendor/bin/sail artisan key:generate
 ```
 
-### 5 - Set up the local environment
+### 6 - Set up the local environment
 
-#### 5.1 - Add a local domain for the application
+#### 6.1 - Add a local domain for the application
 
 Add the following line to your system’s `hosts` file to point the domain to your local machine.
 
