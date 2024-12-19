@@ -33,7 +33,7 @@ cp .env.example .env
 
 ### 3 - Install the composer:
 ```ssh
-sudo composer install
+composer install
 ```
 
 ### 4 - Start the Docker development container
