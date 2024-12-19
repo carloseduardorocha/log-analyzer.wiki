@@ -1,3 +1,5 @@
+[Video Tutorial](https://www.loom.com/share/7109214b320646688352f8b9b2308332?sid=fa9ab1f4-2910-4c0d-aec4-55332f1bc2b4)
+
 To install the project on your development machine, follow these steps:
 
 ## 📌 Pre-requisites
@@ -111,3 +113,9 @@ To run PHPStan and perform a static code analysis, use the following command:
 ```bash
 ./vendor/bin/phpstan analyse -c phpstan.neon --memory-limit 512M
 ```
+
+
+***
+
+## Got any questions? Watch the tutorial video!
+* If you have any doubts during the installation process, check out our tutorial video for a detailed step-by-step guide. [Watch the tutorial video here](https://www.loom.com/share/7109214b320646688352f8b9b2308332?sid=fa9ab1f4-2910-4c0d-aec4-55332f1bc2b4)
