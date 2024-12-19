@@ -8,7 +8,7 @@ Make sure you have <a href="https://docs.docker.com/get-docker/" target="_blank"
 
 ### 1 - Clone the project repository
 
-Run the following command in your terminal to clone the project.
+Run the following command in your terminal to clone the project:
 
 ```bash
 # Clone the repository via SSH
@@ -42,7 +42,7 @@ Start the container by running the following command:
 ./vendor/bin/sail up -d
 ```
 
-### 5 - Run migrations, create symbolic link, and generate the application key
+### 5 - Create symbolic link, run migrations and generate the application key
 
 Inside the project folder, run the following steps:
 
@@ -68,13 +68,13 @@ Inside the project folder, run the following steps:
 
 #### 6.1 - Add a local domain for the application
 
-Add the following line to your system’s `hosts` file to point the domain to your local machine.
+Add the following line to your system’s `hosts` file to point the domain to your local machine:
 
 ```bash
 sudo nano /etc/hosts
 ```
 
-Then add this line at the end of the file:
+Then add this line at the file:
 
 ```bash
 # log-analyzer
