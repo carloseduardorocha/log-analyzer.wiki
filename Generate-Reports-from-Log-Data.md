@@ -117,3 +117,10 @@ storage/app/public/reports
 storage/app/public/reports
 ```
 * Ensure log files have been processed before generating reports, as the reports depend on the data stored in the database.
+
+
+***
+
+## Got any questions? Watch the tutorial video!
+
+* If you have any doubts about generating CSV reports from your data, check out our tutorial video for a step-by-step guide. [Watch the tutorial here](https://www.loom.com/share/70a3fb907e814acc849b299400ba37d5).
