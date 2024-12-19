@@ -1,0 +1,119 @@
+To install the project on your development machine, follow these steps:
+
+## 📌 Pre-requisites
+
+Make sure you have [Docker](https://docs.docker.com/get-docker/) and [Docker Compose](https://docs.docker.com/compose/install/#install-compose) installed on your machine.
+
+## 📌 Project Setup and Dependencies
+
+### 1 - Clone the project repository
+
+Run the following command in your terminal to clone the project.
+
+```bash
+# Clone the repository via SSH
+git clone git@github.com:carloseduardorocha/log-analyzer.git
+```
+
+### 2 - Set up the environment
+
+Navigate to the project directory:
+
+```bash
+cd log-analyzer/
+```
+
+Duplicate the `.env.example` file and rename the copy to `.env`:
+
+```bash
+cp .env.example .env
+```
+
+### 3 - Start the Docker development container
+
+Start the container by running the following command:
+
+```bash
+./vendor/bin/sail up -d
+```
+
+### 4 - Run Composer, run migrations, create symbolic link, and generate the application key
+
+Inside the project folder, run the following steps:
+
+#### 4.1 - Install dependencies with Composer
+
+```bash
+./vendor/bin/sail composer install
+```
+
+#### 4.2 - Create the symbolic link for storage
+
+```bash
+./vendor/bin/sail artisan storage:link
+```
+
+#### 4.3 - Run migrations and seed the database
+
+```bash
+./vendor/bin/sail artisan migrate:fresh --seed
+```
+
+#### 4.4 - Generate the application key
+
+```bash
+./vendor/bin/sail artisan key:generate
+```
+
+### 5 - Set up the local environment
+
+#### 5.1 - Add a local domain for the application
+
+Add the following line to your system’s `hosts` file to point the domain to your local machine.
+
+```bash
+sudo nano /etc/hosts
+```
+
+Then add this line at the end of the file:
+
+```bash
+# log-analyzer
+127.0.0.1 log-analyzer.local
+```
+
+## ⚡ Ready!
+
+Your application should now be running under the following domain:
+
+[http://log-analyzer.local:91](http://log-analyzer.local:91)
+
+## 💡 Tips
+
+### 1 - Database Information
+
+If you want to configure access to an DBMS (Database Management System) - like MySQL Worckbench - for the project, the default values are as follows:
+
+```bash
+DB_HOST=127.0.0.1
+DB_PORT=3325
+DB_DATABASE=log_analyzer
+DB_USERNAME=sail
+DB_PASSWORD=password
+```
+
+### 2 - Running PHPStan (Static Code Analysis)
+
+To run PHPStan and perform a static code analysis, use the following command:
+
+```bash
+./vendor/bin/phpstan analyse -c phpstan.neon --memory-limit 512M
+```
+
+### 3 - Running Project Tests
+
+To run the project's tests, use the following command:
+
+```bash
+./vendor/bin/sail artisan test
+```
