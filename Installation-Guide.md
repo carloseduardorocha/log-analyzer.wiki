@@ -42,29 +42,23 @@ Start the container by running the following command:
 ./vendor/bin/sail up -d
 ```
 
-### 5 - Run Composer, run migrations, create symbolic link, and generate the application key
+### 5 - Run migrations, create symbolic link, and generate the application key
 
 Inside the project folder, run the following steps:
 
-#### 5.1 - Install dependencies with Composer
-
-```bash
-./vendor/bin/sail composer install
-```
-
-#### 5.2 - Create the symbolic link for storage
+#### 5.1 - Create the symbolic link for storage
 
 ```bash
 ./vendor/bin/sail artisan storage:link
 ```
 
-#### 5.3 - Run migrations and seed the database
+#### 5.2 - Run migrations and seed the database
 
 ```bash
 ./vendor/bin/sail artisan migrate:fresh --seed
 ```
 
-#### 5.4 - Generate the application key
+#### 5.3 - Generate the application key
 
 ```bash
 ./vendor/bin/sail artisan key:generate
