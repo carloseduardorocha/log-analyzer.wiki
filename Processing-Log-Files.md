@@ -6,7 +6,7 @@ The Log Analyzer application allows you to process log files by extracting relev
 
 ---
 
-## **First of All:**
+## **First of All**
 
 ### 📄 Postman Documentation
 
