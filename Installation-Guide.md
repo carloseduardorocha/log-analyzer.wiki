@@ -88,6 +88,9 @@ Your application should now be running under the following domain:
 
 [http://log-analyzer.local:91](http://log-analyzer.local:91)
 
+
+***
+
 ## 💡 Tips
 
 ### 1 - Database Information
